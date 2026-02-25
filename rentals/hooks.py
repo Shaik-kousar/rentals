@@ -2,7 +2,7 @@ app_name = "rentals"
 app_title = "Rentals"
 app_publisher = "BWH"
 app_description = "manage rentals in frappe"
-app_email = "kowshu0239@frapee.io"
+app_email = "kowshu0239@frappe.io"
 app_license = "mit"
 
 # Apps
